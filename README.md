@@ -7,8 +7,6 @@ Software developer building tools for creators, with a background in game engine
 - **[Vocal Slice](https://vocalslice.com)**: word-accurate voice slicing for Mac & Windows. Cut audio by selecting text.
 - **[ChillSweep](https://github.com/terranivium/chillsweep)**: a cleanup app that finds what old apps, caches and dev projects left behind, and explains each item
 
-### 📫 Say hi
-
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:wesleyscottuk@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wesley-scott-0bb536101/)
 [![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://terranivium.itch.io)
